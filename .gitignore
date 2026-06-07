@@ -1,0 +1,32 @@
+# Flutter
+attendease-front/build/
+attendease-front/.dart_tool/
+
+# Android Gradle
+attendease-front/android/.gradle/
+
+# Firebase
+attendease-front/android/app/google-services.json
+attendease-front/lib/firebase_options.dart
+
+# Python
+attendease-back/__pycache__/
+attendease-back/venv/
+attendease-back/.venv/
+
+# Environment
+.env
+*.env
+
+# Firebase
+attendease-back/firebase_key.json
+attendease-front/android/app/google-services*.json
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Debug/Test Images
+attendease-back/debug_face_*.jpg
+attendease-back/temp_face.jpg
+attendease-back/test.jpeg
